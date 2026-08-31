@@ -36,17 +36,7 @@ Through this project, I practiced:
 • Working with images and media
 • Organizing a frontend project
 • Writing clean and maintainable code
-💻 Getting Started
-1. Clone the repository
-git clone https://github.com/your-username/youtube-clone.git
-2. Navigate to the project directory
-cd youtube-clone
-3. Run the project
-Since this project uses plain HTML, CSS, and JavaScript, no package installation is required.
-Simply open:
-index.html
-in your browser.
-For the best development experience, you can also use Live Server in Visual Studio Code.
+
 📱 Responsive Design
 The website is designed to work across different screen sizes:
 • 🖥️ Desktop
