@@ -1,0 +1,405 @@
+ #playlistPage {
+     /* border: 1px solid blue; */
+     background-color: rgba(255, 255, 255, 0.9);
+     width: calc(100% - 5.2%);
+     margin-top: 54px;
+    margin-left: 5.2%;
+     padding-top: 25px;
+     overflow-x: hidden;
+
+ }
+
+
+ #playlistPage>#savedVid {
+     display: flex;
+     flex-flow: column wrap;
+     align-items: center;
+     margin-left: 5px;
+ }
+
+ #playlistPage>#savedNum {
+     text-indent: 20px;
+ }
+
+
+
+
+ #playlistPage>#savedVid>.items:hover>.shadow {
+     transition: 0.5s;
+     transform: scale(1);
+     background-color: rgb(228, 234, 251);
+ }
+
+ #playlistPage>#savedVid>.items>.shadow {
+     transition: 0.3s;
+
+     border-radius: 10px;
+     width: 100%;
+     height: 100%;
+
+     transform: scale(0.8);
+     background-color: transparent;
+     position: absolute;
+     top: 0;
+     left: 0;
+ }
+
+
+ #playlistPage>#savedVid>.items {
+     transition: 0.5s;
+     /* border: 1px solid #eee; */
+     border-radius: 10px;
+     width: calc(100% - 20px);
+
+     display: flex;
+     flex-flow: row;
+     justify-content: flex-start;
+     gap: 25%;
+
+
+     height: 245px;
+     padding: 10px;
+
+     position: relative;
+
+ }
+
+ #playlistPage>#savedVid>.items>img {
+     width: 28%;
+     min-width: 330px;
+     max-width: 453px;
+     height: 90%;
+     border-radius: 10px;
+     position: relative;
+     z-index: 20;
+     margin-top: 10px;
+
+ }
+
+ #playlistPage>#savedVid>.items>.holder {
+     /* border: 1px solid red; */
+     display: flex;
+     flex-flow: row;
+     justify-content: center;
+     position: relative;
+     z-index: 20;
+     margin-top: 15px;
+ }
+
+
+ #playlistPage>#savedVid>.items:hover>.holder>.info>span,
+ #playlistPage>#savedVid>.items:hover>.holder>.info>div {
+     color: rgb(18, 50, 152);
+     transition: 0.5s;
+
+ }
+
+ #playlistPage>#savedVid>.items>.holder>.info>span {
+     color: #777;
+     transition: 0.5s;
+
+ }
+
+ #playlistPage>#savedVid>.items>.holder>.info>.dateOfRelease {
+     margin-left: 5px;
+
+ }
+
+
+ #playlistPage>#savedVid>.items>.holder>.info>span>i {
+     font-style: normal;
+     text-indent: 10px;
+     margin-left: 2px;
+     margin-right: 6px;
+ }
+
+
+
+ #playlistPage>#savedVid>.items>.holder>.info>.topic {
+     font-size: 18px;
+     line-height: 25px;
+
+ }
+
+ #playlistPage>#savedVid>.items>.holder>.info>.line1 {
+     display: flex;
+     flex-flow: row;
+ }
+
+ #playlistPage>#savedVid>.items>.holder>.info>.line1>.channelAddress {
+     color: #777;
+     transition: 0.5s;
+     margin-top: -10px;
+
+
+ }
+
+ /* #playlistPage>#savedVid>.items>.holder>.info>.line1>.checkMark {
+     padding: 9px;
+     margin-top: -7px;
+     background: url(../images/icons/icons8-check-mark-48.png) no-repeat;
+     background-size: contain;
+
+ } */
+
+
+
+ #playlistPage>#savedVid>.items>.holder>.icon {
+     border-radius: 50px;
+     width: 36px;
+     height: 36px;
+     /* background-image: url(../images/icons/apple.png); */
+     /* background-repeat: no-repeat;
+    background-size: 100%; */
+     position: absolute;
+     left: 0;
+     top: 12%;
+
+ }
+
+ #playlistPage>#savedVid>.items>.holder>.more:hover>.deleted {
+     opacity: 1;
+     visibility: visible;
+     transition: 0.3s;
+
+ }
+
+ #playlistPage>#savedVid>.items>.holder>.more {
+     transition: 0.5s;
+     width: 20px;
+     height: 20px;
+     background: url(../images/icons/iconThreePoint.png) no-repeat;
+     background-size: 100%;
+     position: absolute;
+     right: -20%;
+     top: 8%;
+     cursor: pointer;
+
+
+
+ }
+
+ #playlistPage>#savedVid>.items>.holder>.more>.deleted:hover {
+
+     background-color: rgba(215, 215, 215, 0.5);
+
+ }
+
+ #playlistPage>#savedVid>.items>.holder>.more>.deleted {
+     transition: 0.3s;
+     border-radius: 10px;
+     background: url(../images/icons/delete.png) no-repeat 5% 50%;
+     background-size: 30px;
+     background-color: rgba(250, 250, 250, 0.5);
+     padding: 10px 20px 10px 30px;
+     position: relative;
+     left: 90%;
+     top: 90%;
+
+     opacity: 0;
+     visibility: hidden;
+
+ }
+
+ /* hint */
+
+ #hint {
+     background: rgba(125, 125, 125, 0.612);
+     backdrop-filter: blur(8px);
+     position: fixed;
+     width: 100%;
+     height: 100%;
+     left: 0;
+     top: 0;
+     z-index: 2000;
+ }
+
+ #hint>.box {
+     box-shadow: 0 0 10px 1px #eee;
+     margin: 20% auto;
+     width: 400px;
+     height: 180px;
+     background-color: rgba(169, 169, 169, 0.622);
+     color: #333;
+
+     border-radius: 20px;
+     display: flex;
+     flex-flow: column;
+     align-items: center;
+ }
+
+ #hint>.box>h2 {
+     font-size: 22px;
+     font-weight: 800;
+     margin-top: 30px;
+
+
+
+ }
+
+
+ #hint>.box>#ok:hover {
+     transition: 0.5s;
+
+     background-color: #cdcdcd;
+ }
+
+ #hint>.box>#ok {
+     width: 80px;
+     height: 40px;
+     text-align: center;
+     line-height: 35px;
+     border-radius: 20px;
+     margin-top: 30px;
+     transition: 0.5s;
+     box-shadow: 0 0 5px 1px #eee;
+     cursor: pointer;
+
+ }
+
+ /* alertSave */
+
+
+ #alertSave {
+     background: rgba(125, 125, 125, 0.612);
+     backdrop-filter: blur(8px);
+     position: fixed;
+     width: 100%;
+     height: 100%;
+     left: 0;
+     top: 0;
+     z-index: 2000;
+ }
+
+ #alertSave>.box {
+     box-shadow: 0 0 10px 1px #eee;
+     margin: 20% auto;
+     width: 400px;
+     height: 180px;
+     background-color: rgba(169, 169, 169, 0.622);
+     color: #333;
+
+     border-radius: 20px;
+     display: flex;
+     flex-flow: column;
+     align-items: center;
+ }
+
+ #alertSave>.box>h2 {
+     font-size: 22px;
+     font-weight: 800;
+     margin-top: 30px;
+
+
+
+ }
+
+
+ #alertSave>.box>#okSave:hover {
+     transition: 0.5s;
+
+     background-color: #cdcdcd;
+ }
+
+ #alertSave>.box>#okSave {
+     width: 80px;
+     height: 40px;
+     text-align: center;
+     line-height: 35px;
+     border-radius: 20px;
+     margin-top: 30px;
+     transition: 0.5s;
+     box-shadow: 0 0 5px 1px #eee;
+     cursor: pointer;
+
+ }
+
+
+
+
+
+ /* view2 */
+
+ #playlistPage.view2 {
+    width: calc(100% - 16%);
+    margin-left:15.8%;
+ }
+
+
+ @media screen and (Max-width:1200px) {
+
+     #playlistPage>#savedVid {
+         display: flex;
+         flex-flow: row wrap;
+         justify-content: space-evenly;
+
+     }
+
+     #playlistPage>#savedVid>.items:hover>.shadow {
+         transition: 0.5s;
+         transform: scale(1);
+         background-color: rgb(228, 234, 251);
+     }
+
+     #playlistPage>#savedVid>.items>.shadow {
+         transition: 0.3s;
+
+         border-radius: 10px;
+         width: 100%;
+         height: 100%;
+
+         transform: scale(0.8);
+         background-color: transparent;
+         position: absolute;
+         top: 0;
+         left: 0;
+     }
+
+
+     #playlistPage>#savedVid>.items {
+         transition: 0.5s;
+         /* border: 1px solid #eee; */
+         border-radius: 10px;
+         width: 28%;
+         min-width: 450px;
+         max-width: 500px;
+         cursor: pointer;
+         display: block;
+         padding: 10px;
+         height: max-content;
+         padding-bottom: 20px;
+
+         position: relative;
+
+     }
+
+     #playlistPage>#savedVid>.items>img {
+         width: 100%;
+         height: 70%;
+         border-radius: 10px;
+         position: relative;
+         z-index: 20;
+     }
+
+     #playlistPage>#savedVid>.items>.holder {
+         /* border: 1px solid red; */
+         display: flex;
+         flex-flow: row;
+         justify-content: flex-start;
+         position: relative;
+         z-index: 20;
+     }
+
+
+     #playlistPage>#savedVid>.items>.holder>.more {
+         width: 20px;
+         height: 20px;
+         background: url(../images/icons/iconThreePoint.png) no-repeat;
+         background-size: 100%;
+         position: absolute;
+         right: 3%;
+         top: 15%;
+
+
+     }
+ }

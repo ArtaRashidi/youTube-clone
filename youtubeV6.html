@@ -1,0 +1,1033 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link href="style/header.css" rel="stylesheet">
+    <link href="style/footer.css" rel="stylesheet">
+    <link href="style/side.css" rel="stylesheet">
+    <link href="style/grid.css" rel="stylesheet">
+    <link href="style/detail.css" rel="stylesheet">
+    <link href="style/channelPage.css" rel="stylesheet">
+    <link href="style/playlistPage.css" rel="stylesheet">
+    <link href="style/likedPage.css" rel="stylesheet">
+
+    
+    
+            <link href="images/icons/favicon.ico" rel="icon">
+
+    <script src="script/posts.json"></script>
+    <script src="script/channels.json"></script>
+    <script src="script/search.js"></script>
+    <script src="script/generate.js"></script>
+    <script src="script/filter.js"></script>
+
+</head>
+
+<body id="all" class="">
+    <div id="header">
+        <div class="top">
+            <div id="menu"></div>
+            <div class="logo"></div>
+            <div class="gap"></div>
+            <div class="searchBox">
+                <input id="search" type="text" placeholder="Search">
+                <div class="searchIcon"></div>
+                <div id="result" class="hide">
+                    <!-- <div>
+                        <img src="images/pictures/apple1.png">
+                        <span>"iPhone 17 Pro:Smart Group Selfies"</span>
+                    </div> -->
+                </div>
+                <div id="overlay" class="hide"></div>
+
+            </div>
+            <div class="record" title="record"></div>
+            <div class="gap2"></div>
+
+            <div class="create">Create</div>
+            <div class="ring"></div>
+            <div class="profile" id="profile">
+                <ul class="holder" id="profDetail">
+                    <li class="items" id="nightSwitch">
+                        <img id="nightIcon" src="images/icons/night.png">Night Mode
+                    </li>
+                    <li class="items">Send feedback</li>
+                    <li class="items">Help</li>
+                    <li class="items">Report history</li>
+                    <li class="items">Setting</li>
+                    <li class="line"></li>
+                    <li class="topic">More from YouTube</li>
+                    <li class="items">YouTube Kids</li>
+                    <li class="items">About Press Copyright
+                        Contact us Creators Advertise
+                        Developers
+                        <div class="gap"></div>
+                        Terms Privacy Policy & Safety
+                        How YouTube Works
+                        Test New Features
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+        <div class="bottom" id="bottom">
+            <div id="allCat">
+
+                <input type="radio" name="category" id="allPost">
+                <label class="category" for="allPost">All</label>
+
+                <input type="radio" name="category" id="news">
+                <label for="news" class="category"> Recently uploaded</label>
+
+                <label class="noCat">Activision</label>
+
+                <label class="noCat">Technology</label>
+
+                <input type="radio" name="category" id="cat5">
+                <label for="cat5" class="category"> Entertaining</label>
+
+                <input type="radio" name="category" id="cat1">
+                <label for="cat1" class="category">Apple </label>
+
+                <label class="noCat">Science</label>
+
+                <input type="radio" name="category" id="cat4">
+                <label for="cat4" class="category">Self-driving cars </label>
+
+                <input type="radio" name="category" id="cat6">
+                <label for="cat6" class="category"> Atmosphere</label>
+
+                <label class="noCat">Flights</label>
+
+                <input type="radio" name="category" id="cat2">
+                <label for="cat2" class="category"> New Cars </label>
+
+                <input type="radio" name="category" id="cat3">
+                <label for="cat3" class="category">Electronic engine </label>
+
+                <label class="noCat">AI</label>
+
+                <label class="noCat">Architecture</label>
+            </div>
+            <div id="rightCat"></div>
+            <div id="leftCat"></div>
+
+        </div>
+    </div>
+
+    <div id="side">
+        <div id="sidePart1">
+            <div class="title" title="Home" id="home">Home</div>
+            <div class="title" title="Shorts">Shorts</div>
+            <div class="title" title="Subscription">Subscription</div>
+            <div class="title" title="You">You</div>
+        </div>
+
+        <div id="sidePart2" class="show">
+            <div class="topic">You ></div>
+
+            <label class="title" title="History">History</label>
+
+            <label class="title" title="playlist" id="playlist">Playlists</label>
+
+            <label class="title" title="Watch later">Watch later</label>
+
+            <label class="title" title="Liked videos" id="likelist">Liked videos</label>
+        </div>
+
+        <div id="sidePart3" class="show">
+            <div class="topic">Subscriptions ></div>
+            <!-- <div class="title"><img class="logo" src="images/icons/apple.png"><i>Apple</i></div> -->
+        </div>
+
+    </div>
+
+    <div id="grid">
+        <!-- <div class="items">
+                <img src="images/pictures/apple1.png">
+                <div class="shadow"></div>
+                <div class="holder">
+                    <img class="icon" src="images/icons/apple.png">
+                    <div class="info">
+                        <h2 class="topic">Apple Event - September 9</h2>
+                        
+                    <div class="line1">    <div class="channelAddress">Apple</div>
+                        <div class="checkMark"></div></div>
+                        <span class="viewNum">30M <i>views</i></span>
+                        <span class="dateOfRelease">5 months <i>ago</i></span>
+                    </div>
+                    <span class="more"></span>
+                </div> -->
+    </div>
+
+    <div id="detailPage">
+        <div id="detailMain">
+            <div class="videoBox">
+                <video id="videoPost"></video>
+                <div class="videoBar">
+                    <img id="pause" src="images/icons/play.png" title="pause">
+                    <div class="volumeBox" title="volume">
+                        <img id="volume" src="images/icons/volume.png"><input id="volumeRange" type="range" min="0"
+                            max="1" value="1" step="0.05">
+                    </div>
+                    <div class="gap"></div>
+                    <div id="fullSize" title="fullscreen"></div>
+                </div>
+
+
+            </div>
+            <h2 id="titlePost"></h2>
+            <div class="info">
+                <div class="channelDetail">
+                    <img id="detailIcon">
+                    <div class="holder">
+                        <div class="holder2">
+                            <h4 id="channelAddress"></h4><span class="checkMark"></span>
+                        </div>
+                        <div class="subscribe">
+                            <span id="subNum"></span>
+                            subscribers
+                        </div>
+                    </div>
+                </div>
+                <span class="gap"></span>
+                <div class="ringBox">
+                    <div id="ringBtn"></div>
+                    <div id="ringMore"></div>
+
+                </div>
+                <div class="like">
+                    <span id="isLike">
+                        <img id="likemark" src="images/icons/like.png">
+
+                    </span>
+                    <span id="disLike"></span>
+                </div>
+                <div id="share">Share</div>
+                <div id="save">Save
+                    <img id="bookmark" src="images/icons/save.png">
+                </div>
+                <div id="download">Download</div>
+                <div id="more"></div>
+            </div>
+            <div class="commentBox">
+                <h2><i>0 </i> Comments</h2>
+                <div class="profile"></div>
+                <div class="searchBox"><input placeholder="Add a comment..." type="text"></div>
+                <ul class="preComments">
+                    <li>that is very good thank you so much</li>
+        
+
+                </ul>
+            </div>
+        </div>
+        <div id="detailSide">
+            <h2>More Related videos</h2>
+            <div id="relatedPosts">
+                <!-- <div class="items">
+                    <img src="images/pictures/apple1.png">
+                    <div class="shadow"></div>
+                    <div class="holder">
+
+                        <div class="info">
+                            <h2 class="topic">Apple Event - September 9</h2>
+
+                            <div class="line1">
+                                <div class="channelAddress">Apple</div>
+                                <div class="checkMark"></div>
+                            </div>
+                            <span class="viewNum">30M <i>views</i></span>
+                            <span class="dateOfRelease">5 months <i>ago</i></span>
+                        </div>
+                        <span class="more"></span>
+                    </div>
+                </div> -->
+            </div>
+        </div>
+
+    </div>
+
+    <div id="channelPage">
+        <div class="top">
+            <img id="wallpaper">
+            <div class="channelInfo">
+                <img id="logo">
+                <div class="detail">
+                    <span id="channelName"></span><span class="checkMark"></span>
+                    <div class="moreDetails">
+                        <span class="subscribeDetail"> <span id="SubscriptionsNum"></span> subscribers</span> .
+                        <span class="videoDetail"><span id="videoNum"> </span> videos</span>
+                        <p id="description"></p>
+
+                    </div>
+                </div>
+            </div>
+            <h4>From This Channel</h4>
+
+        </div>
+        <div class="bottom" id="sameChannelPosts">
+        </div>
+    </div>
+
+    <div id="playlistPage">
+        <h2 id="savedNum"></h2>
+        <div id="savedVid">
+            
+        </div>
+    </div>
+    <div id="likedPage">
+        <h2 id="likedNum"></h2>
+        <div id="likedVid">
+        </div>
+    </div>
+
+
+    
+    <div id="alertSave" class="hide">
+        <div class="box">
+            <h2>The video has already been saved</h2>
+            <div id="okSave">OK</div>
+        </div>
+    </div> 
+       <div id="alertLike" class="hide">
+        <div class="box">
+            <h2>The video has already been added to your like videos</h2>
+            <div id="okLike">OK</div>
+        </div>
+    </div>
+
+
+    <div id="hint" class="hide">
+        <div class="box">
+            <h2>The video has just removed</h2>
+            <div id="ok">OK</div>
+        </div>
+    </div>
+
+    <div id="footer"></div>
+
+    <script>
+
+
+        // switch night mode
+
+        var mode = "day";
+
+        nightSwitch.onclick = function () {
+            if (mode == "day") {
+                all.className = "darkMode";
+                mode = "night";
+                nightIcon.src = "images/icons/day.png";
+            }
+            else if (mode == "night") {
+                all.className = "light";
+                mode = "day";
+                nightIcon.src = "images/icons/night.png";
+
+
+            }
+
+        }
+
+        // click the profile
+
+        var profOpening = false;
+
+        profile.onclick = function () {
+            if (profOpening == false) {
+                profOpening = true;
+                profDetail.style.visibility = "visible";
+                profDetail.style.opacity = "1";
+                profDetail.style.right = "-20px";
+
+            }
+            else if (profOpening == true) {
+                profOpening = false;
+                profDetail.style.visibility = "hidden";
+                profDetail.style.opacity = "0";
+                profDetail.style.right = "-300px";
+
+            }
+        }
+
+
+
+
+        // video setting
+        var ispause = true;
+        var ismute = false;
+
+        pause.onclick = () => {
+            if (ispause == true) {
+                pause.src = "images/icons/pause.png";
+                ispause = false;
+                videoPost.play();
+
+            }
+            else if (ispause == false) {
+                pause.src = "images/icons/play.png";
+                ispause = true;
+                videoPost.pause();
+
+            }
+        }
+
+        volume.onclick = () => {
+            if (ismute == false) {
+                volume.src = "images/icons/mute.png";
+                volumeRange.value = 0;
+                videoPost.volume = 0;
+                ismute = true;
+
+            }
+            else if (ismute == true) {
+                volume.src = "images/icons/volume.png";
+                volumeRange.value = 1;
+                videoPost.volume = 1;
+                ismute = false;
+
+            }
+        }
+
+        volumeRange.oninput = function () {
+
+            videoPost.volume = this.value;
+
+            if (volumeRange.value == 0) {
+                volume.src = "images/icons/mute.png";
+                ismute = true;
+            }
+
+            else {
+                volume.src = "images/icons/volume.png";
+                ismute = false;
+            }
+        }
+
+
+
+
+
+
+        // change botton
+
+        var menuIsClose = true;
+
+        menu.onclick = function () {
+
+            if (menuIsClose == true) {
+                likedPage.className = "view2";
+                playlistPage.className = "view2";
+                channelPage.className = "view2";
+                detailPage.className = "view2";
+                grid.className = "view2";
+                side.className = "view2";
+                header.className = "view2";
+                menuIsClose = false;
+            }
+            else if (menuIsClose == false) {
+                likedPage.className = "";
+                playlistPage.className = "";
+                channelPage.className = "";
+                detailPage.className = "";
+                grid.className = "";
+                side.className = "";
+                header.className = "";
+                menuIsClose = true;
+
+            }
+        }
+
+        home.onclick = function () {
+
+            playlistPage.style.display = "none";
+            likedPage.style.display = "none";
+            channelPage.style.display = "none";
+            detailPage.style.display = "none";
+            bottom.style.display = "";
+            grid.style.display = "";
+            videoPost.pause();
+
+        }
+
+
+        // cat Navigation
+
+        var posCat = 0;
+        leftCat.onclick = function () {
+
+            if (posCat < 0) {
+                posCat = posCat + 7;
+                allCat.style.left = posCat + "%";
+
+
+            }
+        }
+
+        rightCat.onclick = function () {
+            if (posCat > -21) {
+                posCat = posCat - 7;
+                allCat.style.left = posCat + "%";
+            }
+            else if (posCat == -21) {
+                posCat = 0;
+                allCat.style.left = posCat + "%";
+            }
+        }
+
+
+
+
+
+        //  Dynamic Generation
+        fillWithPosts("grid", posts);
+
+
+
+        // SEARCH
+        search.onkeyup = searchPosts;
+
+        overlay.onclick = function () {
+            result.className = "hide";
+            overlay.className = "hide";
+        }
+
+
+
+
+
+        //  FILTER
+
+
+        allPost.onclick = function () {
+            filterData();
+        }
+
+        news.onclick = function () {
+            filterData();
+        }
+
+        cat1.onclick = function () {
+            filterData();
+        }
+
+        cat2.onclick = function () {
+            filterData();
+        }
+
+        cat3.onclick = function () {
+            filterData();
+        }
+
+        cat4.onclick = function () {
+            filterData();
+        }
+
+        cat5.onclick = function () {
+            filterData();
+        }
+
+        cat6.onclick = function () {
+            filterData();
+        }
+
+
+        // PAGES
+
+        detailPage.style.display = "none";
+        likedPage.style.display = "none";
+        channelPage.style.display = "none";
+        playlistPage.style.display = "none";
+
+
+
+        function showDetail(postId) {
+            channelPage.style.display = "none";
+            likedPage.style.display = "none";
+            grid.style.display = "none";
+            bottom.style.display = "none";
+            playlistPage.style.display = "none";
+            detailPage.style.display = "";
+
+
+            // saved videos
+            save.setAttribute("data-id", postId);
+            // liked videos
+            isLike.setAttribute("data-id", postId);
+
+
+            let curPost = posts.find(el => el.id == postId);
+
+            titlePost.innerHTML = curPost.title;
+
+            videoPost.src = "videos/" + curPost.video;
+
+            let postsFromTheSameCategory = posts.filter(el => el.category == curPost.category);
+
+            fillWithPosts("relatedPosts", postsFromTheSameCategory);
+
+
+            let curChannel = channels.find(el => el.id == curPost.channel);
+            channelAddress.innerHTML = curChannel.channel;
+
+            detailIcon.src = "images/icons/" + curChannel.icon;
+
+            subNum.innerHTML = curChannel.subscribers;
+
+            // bookmark
+            let savedVidDataBase = JSON.parse(localStorage.getItem("savedVideos"));
+
+
+            let savedIndex = savedVidDataBase.findIndex(el => el.id == postId);
+
+
+            if (savedIndex != -1) {
+                bookmark.src = "images/icons/darkSave.png";
+            }
+            else {
+                bookmark.src = "images/icons/save.png";
+
+            }
+
+            // likemark
+            let likedVidDataBase = JSON.parse(localStorage.getItem("likedVideo"));
+
+            let likedIndex = likedVidDataBase.findIndex(el => el.id == postId);
+
+            if (likedIndex != -1) {
+                likemark.src = "images/icons/darkLike.png";
+            }
+            else {
+                likemark.src = "images/icons/like.png";
+            }
+
+
+
+            channelAddress.addEventListener("click", function () { showChannel(curChannel.id) })
+
+
+
+        }
+        // list of channels in 'sidePart3'
+
+        for (let el of channels) {
+            let row = document.createElement("div");
+            row.className = "title";
+            row.addEventListener("click", function () { showChannel(el.id); })
+
+            let name = document.createElement("i");
+            name.innerHTML = el.channel;
+
+            let logo = document.createElement("img");
+            logo.className = "logo";
+            logo.src = "images/icons/" + el.icon;
+
+            row.appendChild(logo);
+            row.appendChild(name);
+            sidePart3.appendChild(row);
+        }
+
+        function showChannel(channelId) {
+            grid.style.display = "none";
+            bottom.style.display = "none";
+            detailPage.style.display = "none";
+            playlistPage.style.display = "none";
+            likedPage.style.display = "none";
+            channelPage.style.display = "";
+            videoPost.pause();
+
+
+            let curChannel = channels.find(el => el.id == channelId);
+
+            wallpaper.src = "images/pictures/" + curChannel.wallpaper;
+            logo.src = "images/icons/" + curChannel.icon;
+            channelName.innerHTML = curChannel.channel;
+            SubscriptionsNum.innerHTML = curChannel.subscribers;
+            description.innerHTML = curChannel.description;
+
+
+            let postsFromTheSameChannel = posts.filter(el => el.channel == channelId);
+            videoNum.innerHTML = postsFromTheSameChannel.length;
+
+
+            fillWithPosts("sameChannelPosts", postsFromTheSameChannel);
+
+
+
+        }
+
+
+
+
+
+        // saving post
+
+
+        save.addEventListener("click", () => {
+
+
+
+
+            let savedId = save.getAttribute("data-id");
+
+
+            let curPost = posts.find(el => el.id == savedId);
+
+            let savedVidDataBase = JSON.parse(localStorage.getItem("savedVideos"));
+
+            if (!savedVidDataBase) {
+                savedVidDataBase = [];
+            }
+
+            var savedIndex = savedVidDataBase.findIndex(el => el.id == savedId);
+
+            if (savedIndex != -1) {
+                             alertSave.className = "show";
+                okSave.onclick = ()=>{alertSave.className = "hide";}
+                bookmark.src = "images/icons/darkSave.png";
+            }
+
+            else {
+                savedVidDataBase.push(curPost);
+                bookmark.src = "images/icons/darkSave.png";
+
+            }
+
+            localStorage.setItem("savedVideos", JSON.stringify(savedVidDataBase));
+
+
+
+
+
+        });
+
+        playlist.onclick = function showPlaylist() {
+            grid.style.display = "none";
+            bottom.style.display = "none";
+            detailPage.style.display = "none";
+            likedPage.style.display = "none";
+            channelPage.style.display = "none";
+            playlistPage.style.display = "";
+            videoPost.pause();
+
+
+            let savedVidDataBase = JSON.parse(localStorage.getItem("savedVideos"));
+
+            savedNum.innerHTML = savedVidDataBase.length + " saved videos";
+
+            savedVid.innerHTML = "";
+
+            // fillWithPosts("savedVid", savedVidDataBase);
+
+            for (let ent of savedVidDataBase) {
+
+
+                let item = document.createElement("div");
+                item.className = "items";
+
+                item.addEventListener("click", function () { showDetail(ent.id) });
+
+                let image = document.createElement("img");
+                image.src = "images/pictures/" + ent.picture;
+
+                let shadow = document.createElement("div");
+                shadow.className = "shadow";
+
+
+                let holder = document.createElement("div");
+                holder.className = "holder";
+
+                // let logo = document.createElement("img");
+                // logo.className = "icon";
+
+                // var logoOfChannel = channels.find(el => el.id == jsonDataItem.logo);
+
+
+                // logo.setAttribute("src", "images/icons/" + logoOfChannel.icon);
+
+                let info = document.createElement("div");
+                info.className = "info";
+
+                let line1 = document.createElement("div");
+                line1.className = "line1";
+
+                let check = document.createElement("div");
+                check.className = "checkMark";
+
+
+                let title = document.createElement("h2");
+                title.className = "topic";
+
+                title.innerHTML = ent.title;
+
+
+                // let channel = document.createElement("div");
+                // channel.className = "channelAddress";
+
+                // var nameOfChannel = channels.find(el => el.id == jsonDataItem.channel);
+
+                // channel.innerHTML = nameOfChannel.channel;
+
+
+
+                let view = document.createElement("span");
+                view.className = "viewNum";
+                view.innerHTML = ent.viewNumber + " views ";
+
+
+
+                let date = document.createElement("span");
+                date.className = "dateOfRelease";
+                date.innerHTML = ent.date + " ago ";
+
+
+
+                let more = document.createElement("sapn");
+                more.className = "more";
+
+                let deleted = document.createElement("sapn");
+                deleted.className = "deleted";
+                deleted.innerHTML = "Remove";
+
+
+                deleted.addEventListener("click", function () {
+
+                    savedVidDataBase = savedVidDataBase.filter(el => {
+                        return el.id != ent.id;
+                    });
+                    localStorage.setItem('savedVideos', JSON.stringify(savedVidDataBase));
+                    hint.className = "";
+                    ok.onclick = () => {
+                        hint.className = "hide";
+
+                    }
+
+
+
+                });
+
+
+                item.appendChild(image);
+                item.appendChild(shadow);
+
+                info.appendChild(title);
+                // line1.appendChild(channel);
+                line1.appendChild(check);
+                info.appendChild(line1);
+
+                info.appendChild(view);
+                info.appendChild(date);
+
+                holder.appendChild(info);
+                // holder.appendChild(logo);
+                more.appendChild(deleted);
+                holder.appendChild(more);
+
+                item.appendChild(holder);
+
+
+
+                savedVid.appendChild(item);
+
+
+            }
+        }
+
+
+        // liking post
+
+
+        isLike.addEventListener("click", () => {
+
+
+
+            let likedId = isLike.getAttribute("data-id");
+
+
+            let curPost = posts.find(el => el.id == likedId);
+
+
+
+            let likedVidDataBase = JSON.parse(localStorage.getItem("likedVideo"));
+
+            if (!likedVidDataBase) {
+                likedVidDataBase = [];
+            }
+
+            let likedIndex = likedVidDataBase.findIndex(el => el.id == likedId);
+
+            if (likedIndex != -1) {
+                alertLike.className = "show";
+                okLike.onclick = ()=>{alertLike.className = "hide";}
+                likemark.src = "images/icons/darkLike.png";
+
+            }
+
+            else {
+                likedVidDataBase.push(curPost);
+                likemark.src = "images/icons/darkLike.png";
+
+            }
+
+            localStorage.setItem("likedVideo", JSON.stringify(likedVidDataBase));
+
+
+
+
+
+        });
+
+        likelist.onclick = function showPlaylist() {
+            grid.style.display = "none";
+            bottom.style.display = "none";
+            detailPage.style.display = "none";
+            channelPage.style.display = "none";
+            playlistPage.style.display = "none";
+            likedPage.style.display = "";
+            videoPost.pause();
+
+
+            let likedVidDataBase = JSON.parse(localStorage.getItem("likedVideo"));
+
+            likedNum.innerHTML = likedVidDataBase.length + " liked videos";
+
+            likedVid.innerHTML = "";
+
+            // fillWithPosts("likedVid", likedVidDataBase);
+
+            for (let ent of likedVidDataBase) {
+
+
+                let item = document.createElement("div");
+                item.className = "items";
+
+                item.addEventListener("click", function () { showDetail(ent.id) });
+
+                let image = document.createElement("img");
+                image.src = "images/pictures/" + ent.picture;
+
+                let shadow = document.createElement("div");
+                shadow.className = "shadow";
+
+
+                let holder = document.createElement("div");
+                holder.className = "holder";
+
+                // let logo = document.createElement("img");
+                // logo.className = "icon";
+
+                // var logoOfChannel = channels.find(el => el.id == jsonDataItem.logo);
+
+
+                // logo.setAttribute("src", "images/icons/" + logoOfChannel.icon);
+
+                let info = document.createElement("div");
+                info.className = "info";
+
+                let line1 = document.createElement("div");
+                line1.className = "line1";
+
+                let check = document.createElement("div");
+                check.className = "checkMark";
+
+
+                let title = document.createElement("h2");
+                title.className = "topic";
+
+                title.innerHTML = ent.title;
+
+
+                // let channel = document.createElement("div");
+                // channel.className = "channelAddress";
+
+                // var nameOfChannel = channels.find(el => el.id == jsonDataItem.channel);
+
+                // channel.innerHTML = nameOfChannel.channel;
+
+
+
+                let view = document.createElement("span");
+                view.className = "viewNum";
+                view.innerHTML = ent.viewNumber + " views ";
+
+
+
+                let date = document.createElement("span");
+                date.className = "dateOfRelease";
+                date.innerHTML = ent.date + " ago ";
+
+
+
+                let more = document.createElement("sapn");
+                more.className = "more";
+
+                let deleted = document.createElement("sapn");
+                deleted.className = "deleted";
+                deleted.innerHTML = "Remove";
+
+
+                deleted.addEventListener("click", function () {
+
+                    likedVidDataBase = likedVidDataBase.filter(el => {
+                        return el.id != ent.id;
+                    });
+                    localStorage.setItem('likedVideo', JSON.stringify(likedVidDataBase));
+                    hint.className = "";
+                    ok.onclick = () => {
+                        hint.className = "hide";
+
+                    }
+
+
+
+                });
+
+
+                item.appendChild(image);
+                item.appendChild(shadow);
+
+                info.appendChild(title);
+                // line1.appendChild(channel);
+                line1.appendChild(check);
+                info.appendChild(line1);
+
+                info.appendChild(view);
+                info.appendChild(date);
+
+                holder.appendChild(info);
+                // holder.appendChild(logo);
+                more.appendChild(deleted);
+                holder.appendChild(more);
+
+                item.appendChild(holder);
+
+
+
+                likedVid.appendChild(item);
+
+
+            }
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+
+</body>
+
+</html>

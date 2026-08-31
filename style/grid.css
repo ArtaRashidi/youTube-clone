@@ -1,0 +1,162 @@
+#grid {
+    /* border: 1px solid red;  */
+    background-color: rgba(255, 255, 255, 0.9);
+    width: calc(100% - 5%);
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-evenly;
+    margin-top: 110px;
+    margin-left: 4.7%;
+    padding-top: 25px;
+
+
+
+}
+
+#grid>.items:hover>.shadow {
+    transition: 0.5s;
+    transform: scale(1);
+    background-color: rgb(228, 234, 251);
+}
+
+#grid>.items>.shadow {
+    transition: 0.3s;
+
+    border-radius: 10px;
+    width: 100%;
+    height: 100%;
+
+    transform: scale(0.8);
+    background-color: transparent;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+
+#grid>.items {
+    transition: 0.5s;
+    /* border: 1px solid #eee; */
+    border-radius: 10px;
+    width: 28%;
+    min-width: 450px;
+    max-width: 500px;
+    cursor: pointer;
+
+
+    height: 365px;
+    padding: 10px;
+
+    position: relative;
+
+}
+
+#grid>.items>img {
+    width: 100%;
+    height: 70%;
+    border-radius: 10px;
+    position: relative;
+    z-index: 20;
+}
+
+#grid>.items>.holder {
+    /* border: 1px solid red; */
+    display: flex;
+    flex-flow: row;
+    justify-content: center;
+    position: relative;
+    z-index: 20;
+    margin-top: -5px;
+}
+
+#grid>.items>.holder>.info {
+    width: 80%;
+}
+
+#grid>.items:hover>.holder>.info>span,
+#grid>.items:hover>.holder>.info>div {
+    color: rgb(18, 50, 152);
+    transition: 0.5s;
+
+}
+
+#grid>.items>.holder>.info>span {
+    color: #777;
+    transition: 0.5s;
+
+}
+
+#grid>.items>.holder>.info>.dateOfRelease {
+    margin-left: 5px;
+
+}
+
+
+#grid>.items>.holder>.info>span>i {
+    font-style: normal;
+    text-indent: 10px;
+    margin-left: 2px;
+    margin-right: 6px;
+}
+
+
+
+#grid>.items>.holder>.info>.topic {
+    font-size: 18px;
+    line-height: 25px;
+
+}
+
+#grid>.items>.holder>.info>.line1 {
+    display: flex;
+    flex-flow: row;
+}
+
+#grid>.items>.holder>.info>.line1>.channelAddress {
+    color: #777;
+    transition: 0.5s;
+    margin-top: -10px;
+
+}
+
+#grid>.items>.holder>.info>.line1>.checkMark {
+    padding: 9px;
+    margin-top: -7px;
+    background: url(../images/icons/icons8-check-mark-48.png) no-repeat;
+    background-size: contain;
+
+}
+
+
+
+#grid>.items>.holder>.icon {
+    border-radius: 50px;
+    width: 36px;
+    height: 36px;
+    /* background-image: url(../images/icons/apple.png); */
+    /* background-repeat: no-repeat;
+    background-size: 100%; */
+    position: absolute;
+    left: 0;
+    top: 12%;
+
+}
+
+#grid>.items>.holder>.more {
+    width: 20px;
+    height: 20px;
+    background: url(../images/icons/iconThreePoint.png) no-repeat;
+    background-size: 100%;
+    position: absolute;
+    right: 3%;
+    top: 15%;
+
+
+}
+
+/* view2 */
+
+#grid.view2 {
+    width: calc(100% - 16%);
+    margin-left:15.2%;
+}

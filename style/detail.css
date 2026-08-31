@@ -1,0 +1,661 @@
+#detailPage {
+    /* border: 1px solid blue;  */
+    background-color: rgba(255, 255, 255, 0.9);
+    width: calc(100% - 5%);
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: center;
+    margin-top: 54px;
+    margin-left: 4.7%;
+    padding-top: 25px;
+
+
+}
+
+/* view 2 */
+
+#detailPage.view2 {
+    width: calc(100% - 16%);
+    margin-left:15.2%;
+}
+
+#detailPage>#detailMain {
+    /* border: 1px solid blue; */
+    width: 70%;
+}
+
+#detailPage>#detailMain>.videoBox {
+    width: 90%;
+    min-width: 470px;
+    transform: scale(1.07);
+    position: relative;
+    border-radius: 20px;
+    margin: 5%;
+}
+
+#detailPage>#detailMain>.videoBox:hover>.videoBar {
+    transition: 0.5s ;
+    bottom: 10px;
+    left: 0;
+    opacity: 1;
+    visibility: visible;
+}
+
+
+
+#detailPage>#detailMain>.videoBox>#videoPost {
+    /* border: 1px solid blue;  */
+    width: 100%;
+    border-radius: 20px;
+}
+
+#detailPage>#detailMain>.videoBox>.videoBar {
+    transition: 0.5s 0.7s;
+    border-top: 1px solid #333;
+    width: 100%;
+    height: 50px;
+    position: absolute;
+    bottom: -20px;
+    left: 0;
+    opacity: 0;
+    visibility: hidden;
+    border-radius: 20px;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: flex-start;
+    gap: 10px;
+}
+
+#detailPage>#detailMain>.videoBox>.videoBar>#pause:hover {
+    transition: 0.5s;
+    border: 2px solid #555;
+    background: #111;
+
+}
+
+#detailPage>#detailMain>.videoBox>.videoBar>#pause {
+    transition: 0.3s;
+    border-radius: 50px;
+    border: 2px solid transparent;
+
+    width: 50px;
+    height: 100%;
+    transform: scale(0.7);
+    margin-left: 10px;
+    cursor: pointer;
+
+
+}
+
+#detailPage>#detailMain>.videoBox>.videoBar>.gap {
+    width: 75%;
+}
+
+#detailPage>#detailMain>.videoBox>.videoBar>.volumeBox:hover {
+    transition: 0.5s;
+    border: 2px solid #555;
+    background: #111;
+}
+
+#detailPage>#detailMain>.videoBox>.videoBar>.volumeBox {
+    /* border: 1px solid blue; */
+    transition: 0.3s;
+    border-radius: 50px;
+    border: 2px solid transparent;
+
+    width: 120px;
+    height: 100%;
+    padding-right: 10px;
+    transform: scale(0.8);
+    display: flex;
+    flex-flow: row nowrap;
+
+}
+
+#detailPage>#detailMain>.videoBox>.videoBar>.volumeBox>#volumeRange {
+    appearance: none;
+    height: 3px;
+    background: #ddd;
+    width: 75px;
+    margin: 25px auto 25px;
+    display: block;
+    cursor: pointer;
+
+}
+
+#detailPage>#detailMain>.videoBox>.videoBar>.volumeBox>#volumeRange::-moz-range-thumb {
+    border: 0;
+    background-color: #777;
+}
+
+
+#detailPage>#detailMain>.videoBox>.videoBar>.volumeBox>#volume {
+    width: 45px;
+    height: 100%;
+    transform: scale(0.7);
+    cursor: pointer;
+
+
+}
+
+
+
+#detailPage>#detailMain>.videoBox>.videoBar>#fullSize:hover {
+    transition: 0.5s;
+    border: 2px solid #555;
+    background-color: #111;
+
+}
+
+#detailPage>#detailMain>.videoBox>.videoBar>#fullSize {
+    transition: 0.3s;
+    border-radius: 50px;
+    border: 2px solid transparent;
+
+    width: 50px;
+    height: 100%;
+    background: url(../images/icons/fullSize.png) no-repeat 50%;
+    background-size: 40px;
+    transform: scale(0.8);
+    cursor: pointer;
+
+
+
+}
+
+
+
+
+
+#detailPage>#detailMain>#titlePost {
+    font-weight: bolder;
+    margin: -20px 0px 20px 20px;
+}
+
+#detailPage>#detailMain>.info {
+    /* border: 1px solid blue; */
+    width: 95%;
+    height: 40.5px;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: flex-start;
+    font-weight: 800;
+    padding-left: 20px;
+    gap: 15px;
+}
+
+
+#detailPage>#detailMain>.info>.channelDetail {
+    display: flex;
+    flex-flow: row nowrap;
+    /* border: 1px solid red; */
+}
+
+#detailPage>#detailMain>.info>.channelDetail>img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50px;
+    /* border: 1px solid red; */
+}
+
+#detailPage>#detailMain>.info>.channelDetail>.holder {
+
+    display: flex;
+    flex-flow: column nowrap;
+    padding: 0;
+    margin-left: 10px;
+
+}
+
+
+#detailPage>#detailMain>.info>.channelDetail>.holder>.subscribe {
+
+    font-size: 12px;
+    color: #999;
+    white-space: nowrap;
+    margin-top: 5px;
+    cursor: default;
+}
+
+#detailPage>#detailMain>.info>.channelDetail>.holder>.holder2 {
+    display: flex;
+    flex-flow: row nowrap;
+}
+
+
+#detailPage>#detailMain>.info>.channelDetail>.holder>.holder2>h4:hover {
+    transition: 0.5s;
+    color: rgb(168, 191, 255);
+
+}
+
+#detailPage>#detailMain>.info>.channelDetail>.holder>.holder2>h4 {
+    transition: 0.3s;
+    margin: 0;
+    cursor: pointer;
+
+}
+
+#detailPage>#detailMain>.info>.channelDetail>.holder>.holder2>.checkMark {
+    width: 15px;
+    height: 15px;
+    background: url(../images/icons/icons8-check-mark-48.png) no-repeat 50%;
+    background-size: contain;
+    margin: 5px 0 0 2px;
+}
+
+
+
+
+#detailPage>#detailMain>.info>div:not(.channelDetail) {
+    border-radius: 20px;
+    padding: 10px 13px 10px 40px;
+}
+
+#detailPage>#detailMain>.info>.like {
+
+    display: flex;
+    flex-flow: row nowrap;
+    background-color: #f1f1f1;
+    justify-content: center;
+
+    width: 25px;
+    height: 20px;
+
+
+
+}
+
+#detailPage>#detailMain>.info>.like>#isLike {
+    padding: 15px;
+    cursor: pointer;
+
+   position: relative;
+}
+
+#detailPage>#detailMain>.info>.like>#isLike>#likemark {
+    cursor: pointer;
+
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    left: -15px;
+    top: -5px;
+}
+
+#detailPage>#detailMain>.info>.like>#disLike {
+    background: url(../images/icons/dislike.png)no-repeat 50%;
+
+    background-size: 100%;
+    padding: 15px;
+
+    position: relative;
+    right: 12px;
+    bottom: 5px;
+    border-left: 1px solid #ccc;
+
+}
+
+#detailPage>#detailMain>.info>#share {
+    background: url(../images/icons/share.png) no-repeat 7% 50%;
+    background-color: #f1f1f1;
+    background-size: 35%;
+    height: 20px;
+
+}
+
+#detailPage>#detailMain>.info>#save {
+    height: 20px;
+   background-color: #f1f1f1;
+   position: relative;
+       cursor: pointer;
+
+
+}
+#detailPage>#detailMain>.info>#save>#bookmark {
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    left: 3px;
+    top: 4px;
+        cursor: pointer;
+
+}
+
+
+
+#detailPage>#detailMain>.info>#download {
+    background: url(../images/icons/download.png) no-repeat 10% 50%;
+    background-color: #f1f1f1;
+    background-size: 20%;
+    height: 20px;
+
+}
+
+#detailPage>#detailMain>.info>#more {
+    background: url(../images/icons/moreDetail.png) no-repeat 50%;
+    background-color: #f1f1f1;
+    background-size: 30%;
+    margin-right: 20px;
+    height: 20px;
+
+}
+
+#detailPage>#detailMain>.info>.gap {
+    /* border: 1px solid red; */
+    width: 35%;
+
+}
+
+
+#detailPage>#detailMain>.info>.ringBox {
+
+    display: flex;
+    flex-flow: row nowrap;
+    background-color: #f1f1f1;
+    justify-content: center;
+    gap: 5px;
+    width: 20px;
+    height: 20px;
+
+}
+
+
+#detailPage>#detailMain>.info>.ringBox>#ringBtn {
+    /* border: 1px solid red; */
+    background: url(../images/icons/ring.png) no-repeat 50%;
+    background-size: 100%;
+    padding: 15px;
+
+    position: relative;
+    right: 10px;
+    bottom: 5px;
+
+}
+
+#detailPage>#detailMain>.info>.ringBox>#ringMore {
+    padding: 15px;
+    /* border: 1px solid red; */
+    background: url(../images/icons/more.png) no-repeat 50%;
+    background-size: 100%;
+    padding: 15px;
+
+    position: relative;
+    right: 10px;
+    bottom: 5px;
+}
+
+#detailPage>#detailMain>.commentBox {
+    margin-top: 20px;
+    width: 100%;
+    /* border: 1px solid #ddd; */
+    padding: 20px
+}
+
+#detailPage>#detailMain>.commentBox>h2 {
+    font-size: 22px;
+    font-weight: 800;
+    margin: 10px 0;
+}
+
+#detailPage>#detailMain>.commentBox>h2>i {
+    font-style: normal;
+}
+
+#detailPage>#detailMain>.commentBox>.profile {
+    /* border: 1px solid red; */
+    background: url(../images/icons/profile.png) no-repeat 50%;
+    background-color: #eee;
+    background-size: 70%;
+    padding: 18px;
+
+    border-radius: 50px;
+    display: inline-block;
+
+}
+
+#detailPage>#detailMain>.commentBox>.searchBox {
+    border-bottom: 1px solid #ddd;
+    width: 70%;
+    margin: 30px 10px;
+    display: inline-block;
+
+
+}
+
+#detailPage>#detailMain>.commentBox>.searchBox>input {
+    outline: none;
+    border: none;
+    width: 100%;
+}
+
+
+#detailPage>#detailMain>.commentBox>.preComments {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    display: flex;
+    flex-flow: column;
+    justify-content: flex-start;
+}
+
+#detailPage>#detailMain>.commentBox>.preComments>li {
+    border-bottom: 1px solid #eee;
+    font-size: 16px;
+    line-height: 60px;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* DETAIL SIDE */
+
+#detailPage>#detailSide {
+    /* border: 1px solid red; */
+    width: 30%;
+}
+
+#detailPage>#detailSide>h2 {
+    padding-left: 10px;
+    font-size: 20px;
+}
+
+#detailPage>#detailSide>#relatedPosts {
+    display: flex;
+    flex-flow: column nowrap;
+}
+
+
+#detailPage>#detailSide>#relatedPosts>.items:hover>.shadow {
+    transition: 0.5s;
+    transform: scale(1);
+    background-color: rgb(228, 234, 251);
+}
+
+#detailPage>#detailSide>#relatedPosts>.items>.shadow {
+    transition: 0.3s;
+
+    border-radius: 10px;
+    width: 100%;
+    height: 100%;
+
+    transform: scale(0.8);
+    background-color: transparent;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+
+#detailPage>#detailSide>#relatedPosts>.items {
+    transition: 0.5s;
+    /* border: 1px solid #eee; */
+    border-radius: 10px;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+        cursor: pointer;
+
+    overflow: hidden;
+    height: 100px;
+    padding: 7px;
+
+    position: relative;
+
+}
+
+#detailPage>#detailSide>#relatedPosts>.items>img {
+    width: 40%;
+        max-width:450px;
+
+    height: 100%;
+    border-radius: 10px;
+    position: relative;
+    z-index: 20;
+}
+
+#detailPage>#detailSide>#relatedPosts>.items>.holder {
+    /* border: 1px solid red; */
+    display: flex;
+    flex-flow: row;
+    justify-content: center;
+    position: relative;
+    z-index: 20;
+    width: 60%;
+}
+
+#detailPage>#detailSide>#relatedPosts>.items>.holder>.icon {
+    display: none;
+}
+
+
+#detailPage>#detailSide>#relatedPosts>.items>.holder>.info {
+    /* border: 1px solid red; */
+    font-size: 14px;
+    width: 90%;
+
+}
+
+#detailPage>#detailSide>#relatedPosts>.items:hover>.holder>.info>span,
+#detailPage>#detailSide>#relatedPosts>.items:hover>.holder>.info>div {
+    color: rgb(18, 50, 152);
+    transition: 0.5s;
+}
+
+#detailPage>#detailSide>#relatedPosts>.items>.holder>.info>span {
+    color: #777;
+    transition: 0.5s;
+
+}
+#detailPage>#detailSide>#relatedPosts>.items>.holder>.info>.dateOfRelease { 
+    margin-left: 3px;
+}
+
+
+
+#detailPage>#detailSide>#relatedPosts>.items>.holder>.info>span>i {
+    font-style: normal;
+    text-indent: 10px;
+    margin-left: 2px;
+    margin-right: 6px;
+}
+
+
+
+#detailPage>#detailSide>#relatedPosts>.items>.holder>.info>.topic {
+    /* border: 1px solid red; */
+    line-height: 25px;
+    font-size: 14px;
+    width: 95%;
+
+}
+
+#detailPage>#detailSide>#relatedPosts>.items>.holder>.info>.line1 {
+    display: flex;
+    flex-flow: row;
+}
+
+#detailPage>#detailSide>#relatedPosts>.items>.holder>.info>.line1>.channelAddress {
+    color: #777;
+    transition: 0.5s;
+    margin-top: -10px;
+
+
+}
+
+#detailPage>#detailSide>#relatedPosts>.items>.holder>.info>.line1>.checkMark {
+    padding: 7px;
+    margin-top: -7px;
+    background: url(../images/icons/icons8-check-mark-48.png) no-repeat;
+    background-size: contain;
+
+}
+
+
+
+#detailPage>#detailSide>#relatedPosts>.items>.holder>.more {
+    width: 15px;
+    height: 15px;
+    background: url(../images/icons/iconThreePoint.png) no-repeat;
+    background-size: 100%;
+    position: absolute;
+    right: 3%;
+    top: 18%;
+}
+
+@media screen and (Max-width:1360px) {
+
+    #detailPage { 
+    flex-flow: column nowrap; 
+    align-items: center;
+}
+
+
+#detailPage>#detailSide {
+    /* border: 1px solid blue; */
+    width: 70%;
+}
+
+    #detailPage>#detailMain>#titlePost {
+        margin-top: 10px;
+    }
+#detailPage>#detailSide>#relatedPosts>.items {
+  height: 150px;
+}
+
+#detailPage > #detailMain > .info > .ringBox, 
+#detailPage > #detailMain > .info > #more {
+display: none;
+}
+
+#detailPage>#detailMain>.info>.gap {
+    width: 25%;
+}
+
+
+}
+@media screen and (Max-width:1000px){
+    #detailPage>#detailMain>#titlePost {
+    margin-top: 20px;
+    font-size: 18px;
+}
+#detailPage > #detailMain > .info > #download {
+    display: none;
+
+}
+
+
+#detailPage.view2 {
+    margin-left:10%;
+}
+
+
+}

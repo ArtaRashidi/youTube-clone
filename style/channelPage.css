@@ -1,0 +1,252 @@
+#channelPage {
+    /* border: 1px solid blue;  */
+    background-color: rgba(255, 255, 255, 0.9);
+    width: calc(100% - 5%);
+    margin-top: 54px;
+    margin-left: 4.7%;
+    padding-top: 25px;
+}
+
+
+/* view 2 */
+
+#channelPage.view2 {
+   width: calc(100% - 16%);
+    margin-left:15.2%;
+}
+
+
+#channelPage>.top {
+    width: 100%;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    flex-flow: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#channelPage>.top>#wallpaper {
+    width: 90%;
+    min-width: 800px;
+    height: 250px;
+    border-radius: 20px;
+}
+
+#channelPage>.top>.channelInfo {
+    width: 90%;
+    /* border: 1px solid blue; */
+    display: flex;
+    flex-flow: row;
+    cursor: default;
+}
+
+#channelPage>.top>.channelInfo>#logo {
+    width: 150px;
+    height: 150px;
+    margin-right: 20px;
+    border-radius: 50%;
+}
+
+#channelPage>.top>.channelInfo>.detail {
+    /* border: 1px solid #ddd; */
+    width: 50%;
+    padding-top: 10px;
+
+}
+
+#channelPage>.top>.channelInfo>.detail>#channelName {
+    font-size: 36px;
+    font-weight: 900;
+}
+
+#channelPage>.top>.channelInfo>.detail>.checkMark {
+    /* border: 1px solid blue; */
+    padding: 10px;
+    margin-left: 7px;
+    background: url(../images/icons/icons8-check-mark-48.png) no-repeat 50%;
+    background-size: 100%;
+
+}
+
+#channelPage>.top>.channelInfo>.detail>.moreDetails {
+    margin-top: 10px;
+    width: 100%;
+    /* border: 1px solid #ddd; */
+    color: #555;
+}
+
+#channelPage>.top>.channelInfo>.detail>.moreDetails>.videoDetail,
+#channelPage>.top>.channelInfo>.detail>.moreDetails>.subscribeDetail {
+    font-weight: 600;
+    margin-left: 5px;
+}
+
+
+#channelPage>.top>h4 {
+    font-size: 22px;
+    color: #444;
+    border-bottom: 1px solid #222;
+    display: inline-block;
+    padding-bottom: 10px;
+    align-self: flex-start;
+    margin: 0;
+    position: relative;
+    left: 5%;
+}
+
+
+/* bottom */
+
+#channelPage>.bottom {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-evenly;
+}
+
+
+#channelPage>.bottom>.items:hover>.shadow {
+    transition: 0.5s;
+    transform: scale(1);
+    background-color: rgb(228, 234, 251);
+}
+
+#channelPage>.bottom>.items>.shadow {
+    transition: 0.3s;
+
+    border-radius: 10px;
+    width: 100%;
+    height: 100%;
+
+    transform: scale(0.8);
+    background-color: transparent;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+
+#channelPage>.bottom>.items {
+    transition: 0.5s;
+    /* border: 1px solid #eee; */
+    border-radius: 10px;
+    width: 28%;
+    min-width: 450px;
+    max-width: 500px;
+    cursor: pointer;
+
+
+    height: 365px;
+    padding: 10px;
+
+    position: relative;
+
+}
+
+#channelPage>.bottom>.items>img {
+    width: 100%;
+    height: 70%;
+    border-radius: 10px;
+    position: relative;
+    z-index: 20;
+}
+
+#channelPage>.bottom>.items>.holder {
+    /* border: 1px solid red; */
+    display: flex;
+    flex-flow: row;
+    justify-content: center;
+    position: relative;
+    z-index: 20;
+    margin-top: -5px;
+}
+
+#channelPage>.bottom>.items>.holder>.info {
+    width: 80%;
+}
+
+#channelPage>.bottom>.items:hover>.holder>.info>span,
+#channelPage>.bottom>.items:hover>.holder>.info>div {
+    color: rgb(18, 50, 152);
+    transition: 0.5s;
+}
+
+#channelPage>.bottom>.items>.holder>.info>span {
+    color: #777;
+    transition: 0.5s;
+
+}
+
+#channelPage>.bottom>.items>.holder>.info>span>i {
+    font-style: normal;
+    text-indent: 10px;
+    margin-left: 2px;
+    margin-right: 6px;
+}
+
+
+
+#channelPage>.bottom>.items>.holder>.info>.topic {
+    font-size: 18px;
+    line-height: 25px;
+
+}
+
+#channelPage>.bottom>.items>.holder>.info>.line1 {
+    display: flex;
+    flex-flow: row;
+}
+
+#channelPage>.bottom>.items>.holder>.info>.line1>.channelAddress {
+    color: #777;
+    transition: 0.5s;
+    margin-top: -10px;
+
+}
+
+#channelPage>.bottom>.items>.holder>.info>.line1>.checkMark {
+    padding: 9px;
+    margin-top: -7px;
+    background: url(../images/icons/icons8-check-mark-48.png) no-repeat;
+    background-size: contain;
+
+}
+
+
+
+#channelPage>.bottom>.items>.holder>.icon {
+    border-radius: 50px;
+    width: 36px;
+    height: 36px;
+    /* background-image: url(../images/icons/apple.png); */
+    /* background-repeat: no-repeat;
+    background-size: 100%; */
+    position: absolute;
+    left: 0;
+    top: 12%;
+
+}
+
+#channelPage>.bottom>.items>.holder>.more {
+    width: 20px;
+    height: 20px;
+    background: url(../images/icons/iconThreePoint.png) no-repeat;
+    background-size: 100%;
+    position: absolute;
+    right: 3%;
+    top: 15%;
+
+
+}
+
+@media screen and (Max-width:1150px) {
+
+
+#channelPage.view2 {
+    margin-left: 130px;
+}
+#channelPage > .top > #wallpaper{
+    display: none;
+}
+
+
+}

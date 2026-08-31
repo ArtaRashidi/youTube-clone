@@ -1,0 +1,191 @@
+#side {
+  /* border: 1px solid  #999; */
+  background-color: rgba(255, 255, 255);
+  display: flex;
+  flex-flow: column;
+
+  width: 4%;
+  margin-top: 55px;
+
+  position: fixed;
+  left: 0px;
+  top: 0px;
+  bottom: 0;
+  white-space: nowrap;
+  z-index: 1000;
+  padding: 0px 10px;
+  cursor: default;
+}
+
+#side > #sidePart1 > .title {
+  transition: 0.3s;
+  height: 75px;
+  border-radius: 10px;
+  text-align: center;
+  line-height: 100px;
+  font-size: 12px;
+  margin-bottom: 10px;
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+#side > #sidePart1 > .title:nth-child(1) {
+  background: url(../images/icons/home.png) no-repeat 50% 10%;
+  background-size: 35px;
+}
+
+#side > #sidePart1 > .title:nth-child(2) {
+  background: url(../images/icons/shorts.png) no-repeat 50% 10%;
+  background-size: 35px;
+}
+
+#side > #sidePart1 > .title:nth-child(3) {
+  background: url(../images/icons/sub.png) no-repeat 50% 10%;
+  background-size: 35px;
+}
+
+#side > #sidePart1 > .title:nth-child(4) {
+  background: url(../images/icons/prof.png) no-repeat 50% 10%;
+  background-size: 35px;
+}
+
+#side > #sidePart1 > .title:hover {
+  background-color: rgba(234, 234, 234, 0.95);
+}
+
+#side > #sidePart2,
+#side > #sidePart3 {
+  display: none;
+}
+
+/* view2 */
+
+#side.view2 {
+  width: 14.6%;
+  padding: 0px 10px;
+  overflow-y: auto;
+}
+
+#side.view2 > #sidePart2,
+#side.view2 > #sidePart3 {
+  display: block;
+}
+
+#side.view2 > #sidePart1 > .title,
+#side.view2 > #sidePart2 > .title,
+#side.view2 > #sidePart3 > .title {
+  border-radius: 10px;
+  text-align: center;
+  font-size: 18px;
+  line-height: 50px;
+  transition: 0.3s;
+  height: 60px;
+  font-weight: 600;
+  background-color: rgba(255, 255, 255, 1);
+  background-repeat: no-repeat;
+  background-position: 7% 15%;
+  background-size: 30px;
+}
+
+#side.view2 > #sidePart1 > .title:hover {
+  background-color: rgba(235, 235, 235, 0.95);
+}
+
+#side.view2 > div {
+  border-bottom: 1px solid #eee;
+}
+
+#side.view2 > #sidePart2 > label {
+  display: block;
+}
+#side.view2 > #sidePart2 > input {
+  display: none;
+}
+
+#side.view2 > #sidePart2 > label:nth-of-type(1) {
+  background: url(../images/icons/history.png) no-repeat 7% 30%;
+  background-size: 35px;
+}
+
+#side.view2 > #sidePart2 > label:nth-of-type(2) {
+  background: url(../images/icons/playlist.png) no-repeat 7% 30%;
+  background-size: 35px;
+  cursor: pointer;
+}
+
+#side.view2 > #sidePart2 > .title:nth-of-type(3) {
+  background: url(../images/icons/watchLater.png) no-repeat 7% 30%;
+  background-size: 35px;
+}
+
+#side.view2 > #sidePart2 > .title:nth-of-type(4) {
+  background: url(../images/icons/like.png) no-repeat 7% 30%;
+  background-size: 35px;
+  cursor: pointer;
+}
+
+#side.view2 > #sidePart2 > .title:hover {
+  background-color: rgba(235, 235, 235, 0.95);
+}
+
+#side.view2 > #sidePart3 > .title:hover {
+  background-color: rgba(235, 235, 235, 0.95);
+}
+
+#side.view2 > #sidePart3 > .title {
+  display: flex;
+  flex-flow: row;
+  justify-content: flex-start;
+}
+#side.view2 > #sidePart3 > .title > i {
+  font-style: normal;
+  text-indent: 30px;
+}
+
+#side.view2 > #sidePart3 > .title > .logo {
+  width: 45px;
+  height: 45px;
+  border-radius: 50px;
+  margin: 3px;
+  /* border: 1px solid red; */
+}
+
+#side.view2 > div > .topic:hover {
+  transition: 0.5s;
+  color: #666;
+}
+
+#side.view2 > div > .topic {
+  font-size: 20px;
+  padding: 15px;
+  font-weight: 600;
+}
+
+@media screen and (max-width: 1150px) {
+  #side > #sidePart1 > .title:nth-child(1),
+  #side > #sidePart1 > .title:nth-child(2),
+  #side > #sidePart1 > .title:nth-child(3),
+  #side > #sidePart1 > .title:nth-child(4) {
+    background-position: 50%;
+    color: transparent;
+  }
+
+  #side.view2 {
+    width: 6%;
+  }
+  #side.view2 > #sidePart2,
+  #side.view2 > #sidePart3 {
+    color: transparent;
+  }
+  #side.view2 > #sidePart2 > .topic,
+  #side.view2 > #sidePart3 > .topic {
+    display: none;
+  }
+  #side.view2 > #sidePart2 > label:nth-of-type(1),
+  #side.view2 > #sidePart2 > label:nth-of-type(2),
+  #side.view2 > #sidePart2 > .title:nth-of-type(3),
+  #side.view2 > #sidePart2 > .title:nth-of-type(4) {
+    background-position: 50%;
+  }
+}

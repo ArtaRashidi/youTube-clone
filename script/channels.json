@@ -1,0 +1,13 @@
+         var channels = [{id:1,icon:"apple.png",channel:"Apple", wallpaper:"wallapple.png" , subscribers:"20.6M",description:"Welcome to the Official Apple YouTube channel"},
+                        {id:2,icon:"benz.png",channel:"Mercedes-Benz", wallpaper:"wallbenz.png" , subscribers:"2.9M",description:"Welcome to the Official benz YouTube channel"},
+                        {id:3,icon:"ferrari.png",channel:"Ferrari", wallpaper:"wallferrari.png" , subscribers:"2.53M",description:"Welcome to the Official ferrari YouTube channel"},
+                        {id:4,icon:"cod.png",channel:"Call Of Duty", wallpaper:"wallcod.png" , subscribers:"8.10M",description:"Welcome to the Official call of duty YouTube channel"},
+                        {id:5,icon:"lambo.png",channel:"Lamborgini", wallpaper:"walllambo.png" , subscribers:"9.32M",description:"Welcome to the Official lambo YouTube channel"},
+                        {id:6,icon:"nasa.png",channel:"NASA", wallpaper:"wallnasa.png" , subscribers:"12.6M",description:"Welcome to the Official nasa YouTube channel"},
+                        {id:7,icon:"bmw.png",channel:"BMW", wallpaper:"wallbmw.png" , subscribers:"1.9M",description:"Welcome to the Official bmw YouTube channel"},
+                        {id:8,icon:"toyota.png",channel:"Toyota", wallpaper:"walltoyota.png" , subscribers:"4.6M",description:"Welcome to the Official toyota YouTube channel"},
+                        {id:9,icon:"tesla.png",channel:"Tesla", wallpaper:"walltesla.png" , subscribers:"15.2M",description:"Welcome to the Official tesla YouTube channel"},
+                        {id:10,icon:"dodge.png",channel:"Dodge", wallpaper:"walldodge.png" , subscribers:"1.2M",description:"Welcome to the Official dodge YouTube channel"}
+            ]
+
+
